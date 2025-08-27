@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GetNotification</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-animated">
+
+  <!-- Top Tip Bar -->
+  <div class="top-tip">
+    🔔 Stay updated — We'll notify you when free certifications drop!
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <div class="big-bell-container">
+  <i class="fas fa-bell big-glow-bell"></i>&nbsp;&nbsp;<h1 class="big-bell-title">Get Notified</h1>
+</div>
+
+<div class="notebook-section">
+  <h2>✏️ What's this site about?</h2>
+  <p>
+    GetNotification helps you stay updated on the latest <strong>free and discounted certifications</strong> 
+    that match your career dreams — like Data Analyst, Digital Marketing, Cloud Engineer and more!
+  </p>
+  <p>
+    Just type your interest, and your email. We’ll search the web regularly, and <strong>notify you</strong> 
+    the moment something useful shows up! So you never miss a chance to level up 🌟
+  </p>
+  <p>
+    It’s free, easy, and built for ambitious learners like you. Let’s get certified the smart way 📚
+  </p>
+</div>
+<div class="cert-grid">
+  <!-- Coursera -->
+  <a href="https://www.coursera.org" target="_blank" class="cert-card" title="Visit Coursera">
+    <div class="cert-front">
+      <img src="https://d3njjcbhbojbot.cloudfront.net/web/images/favicons/apple-touch-icon-76x76.png" alt="Coursera Logo" />
+    </div>
+    <div class="cert-back">
+      <p>Top university courses & job-ready certificates.</p>
+    </div>
+  </a>
+
+  <!-- edX -->
+  <a href="https://www.edx.org" target="_blank" class="cert-card" title="Visit edX">
+    <div class="cert-front">
+      <img src="https://www.edx.org/favicon.ico" alt="edX Logo" />
+    </div>
+    <div class="cert-back">
+      <p>Learn from Harvard, MIT & more. Get certified.</p>
+    </div>
+  </a>
+
+  <!-- Udemy -->
+  <a href="https://www.udemy.com" target="_blank" class="cert-card" title="Visit Udemy">
+    <div class="cert-front">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/apple-touch-icon.png" alt="Udemy Logo" />
+    </div>
+    <div class="cert-back">
+      <p>Affordable skills for jobs and freelancing.</p>
+    </div>
+  </a>
+
+  <!-- Google -->
+  <a href="https://grow.google/certificates/" target="_blank" class="cert-card" title="Visit Google Career Certificates">
+    <div class="cert-front">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google Logo" />
+    </div>
+    <div class="cert-back">
+      <p>Certifications in IT, Data, UX, and more.</p>
+    </div>
+  </a>
+</div>
+
+    <!-- Main Container -->
+    <div class="container">
+      <div class="header">
+        <i class="fas fa-bell animated-bell"></i>
+        <h2 class="title">GetNotified</h2>
+      </div>
+      <p class="subtitle">Be the first to know when new certifications launch!</p>
+
+      <form action="/submit" method="POST" class="form">
+        <input type="text" name="career" placeholder="Enter career interest (e.g., Data Analyst)" required />
+        <input type="email" name="email" placeholder="Enter your email" required />
+        <button type="submit">Notify Me</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    Made by Aashith M | © 2025 GetNotified
+  </footer>
+
+</body>
+</html>

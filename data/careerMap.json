@@ -1,0 +1,20 @@
+{
+  "Data Analyst": ["excel", "sql", "python", "tableau", "power bi", "data visualization"],
+  "Data Scientist": ["machine learning", "deep learning", "python", "statistics", "pandas", "matplotlib"],
+  "AI/ML Engineer": ["machine learning", "deep learning", "tensorflow", "pytorch", "nlp", "computer vision"],
+  "Web Developer": ["html", "css", "javascript", "react", "node.js", "frontend", "backend"],
+  "Full Stack Developer": ["frontend", "backend", "javascript", "react", "node.js", "mongodb", "express"],
+  "Mobile App Developer": ["flutter", "react native", "android", "ios", "kotlin", "swift"],
+  "DevOps Engineer": ["devops", "docker", "kubernetes", "ci/cd", "jenkins", "linux"],
+  "Cloud Engineer": ["aws", "gcp", "azure", "cloud computing", "serverless", "cloud architecture"],
+  "Cybersecurity Specialist": ["cybersecurity", "network security", "ethical hacking", "penetration testing", "kali linux"],
+  "UI/UX Designer": ["figma", "adobe xd", "user research", "wireframe", "prototyping", "design thinking"],
+  "Digital Marketing": ["seo", "google ads", "social media", "email marketing", "content marketing", "analytics"],
+  "Product Manager": ["product management", "agile", "scrum", "roadmap", "user story", "design sprint"],
+  "Financial Analyst": ["financial modeling", "excel", "valuation", "accounting", "power bi", "forecasting"],
+  "Blockchain Developer": ["blockchain", "solidity", "web3", "ethereum", "smart contracts", "nft"],
+  "Game Developer": ["unity", "unreal engine", "game design", "c#", "game physics", "2d/3d modeling"],
+  "Business Analyst": ["business analysis", "excel", "sql", "requirement gathering", "power bi", "communication"],
+  "HR Professional": ["recruitment", "employee engagement", "hr analytics", "labor laws", "talent management"],
+  "Content Creator": ["content writing", "blogging", "video editing", "youtube", "copywriting", "canva"]
+}
